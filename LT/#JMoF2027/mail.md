@@ -33,11 +33,11 @@ header: anthrotech-talk #JMoF2027
 
 ```
 // 通常のメールアドレス
-test@example.com
+test@gmail.com
 
 // エイリアスを付けたメールアドレス
-// test@example.comと同じように受信できる
-test+alias@example.com
+// test@gmail.comと同じように受信できる
+test+alias@gmail.com
 ```
 
 ---
