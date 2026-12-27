@@ -151,8 +151,9 @@ RFC5322はヘッダを解釈するためにかなり緩い
 
 # Quoted-string
 
-- これもRFC5322で定義されている
-- `"`で囲った、`"`と`\`以外のUS-ASCII文字
+- RFC5321で定義されている（RFC5322のquoted-stringとは別物）
+- `"`で囲った、印字可能なUS-ASCII文字のうち`"`と`\`以外
+- `\`はquoted-pairとして使え、`"`や`\`自体もエスケープできる
 
 ---
 <!-- _class: divider -->
@@ -168,7 +169,7 @@ RFC5322はヘッダを解釈するためにかなり緩い
 DNS解決可能な形式
 
 - 英数字と`-`のみ
-  - `-`は1文字目、末尾、連続はNG
+  - `-`は1文字目、末尾はNG
 - 255文字まで
 
 ---
@@ -208,7 +209,7 @@ DNS解決可能な形式
 # domain-literal
 
 - `[CFWS] "[" *([FWS] dtext) [FWS] "]" [CFWS]`
-  - dtext: `[` `]` `\` 以外のUS-ASCII文字
+  - dtext: 印字可能US-ASCII（`!`〜`~`）のうち`[` `]` `\`以外
   - ドメインにCFWSが使えるって言ってる(は？)
   - `[]`内にFWSを入れてもいい(は？)
   - `foo.bar@[12 3. 45.6 7.89 ](comment)`
@@ -250,7 +251,7 @@ DNS解決可能な形式
 
 WHATWG(Web Hypertext Application Technology Working Group)が策定しているHTML標準
 
-WHATWG: Apple, Mozilla, Operaのメンバーで創立されたワーキンググループ。W3Cによる仕様策定はHTML5で廃止され、今はHTML Living StandardがHTMLの標準仕様。
+WHATWG: Apple, Mozilla, Operaのメンバーで創立されたワーキンググループ。2019年のW3Cとの合意でW3Cによる独自のHTML仕様策定は終了し、今はHTML Living StandardがHTMLの標準仕様。
 
 ---
 
