@@ -12,7 +12,20 @@ header: anthrotech-talk #6
 
 ---
 
+
+# 誰？
+
+![w:50](https://anthrotech.dev/assets/oinarisummer/avatar.png) ゆん
+
+- AWSとWebアプリケーションを仕事にしています
+- 好きなAWSサービス: Lambda
+↑これ書かないとAWS界隈から消されるらしい
+- 最近はMeta Museをライカンさんにして遊んでる
+
+---
+
 <!-- _class: divider -->
+
 # 前提
 
 ---
@@ -62,6 +75,11 @@ test+alias@example.com
 <!-- _class: divider -->
 
 # クレームが1行増えることになった
+
+---
+<!-- _class: divider -->
+
+# でもこれって結構あるある
 
 ---
 <!-- _class: divider -->
