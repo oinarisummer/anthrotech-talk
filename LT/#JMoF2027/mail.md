@@ -12,6 +12,14 @@ header: anthrotech-talk #JMoF2027
 
 ---
 
+# はじめに
+
+- Anthrotech Talk #6の加筆修正版です
+- わかりやすさのために、厳密には一部不正確な説明があります。石を投げないよ(しつけ)
+うにお願いします。(注文)
+
+---
+
 # 誰？
 
 ![w:50](https://anthrotech.dev/assets/oinarisummer/avatar.png) ゆん
@@ -19,10 +27,9 @@ header: anthrotech-talk #JMoF2027
 - AWSとWebアプリケーションを仕事にしています
 - 好きなAWSサービス: Lambda
 ↑これ書かないとAWS界隈から消されるらしい
-- 最近はMeta Museをライカンさんにして遊んでる
+- 最近はMeta Museをライカンさんにして管理していただいています
 
 ---
-
 <!-- _class: divider -->
 
 # 前提
@@ -57,12 +64,14 @@ test+alias@gmail.com
 
 ---
 <!-- _class: image-only -->
-![w:100%](images/image.png)
+
+![](images/image.png)
 
 ---
 
 <!-- _class: image-only -->
-![w:100%](images/validated.png)
+
+![](images/validated.png)
 
 ---
 <!-- _class: divider -->
@@ -80,14 +89,14 @@ test+alias@gmail.com
 # 最近の事例
 
 ---
-
 <!-- _class: image-only -->
+
 ![bg h:80%](images/fcn.png)
 
 ---
 <!-- _class: image-right -->
 
-**どうにかよろしくお願いします**
+**この発表を聞いていってくれると嬉しいですね**
 
 ![blur](images/nic1500_11.png)
 
@@ -236,7 +245,7 @@ DNS解決可能な形式
 
 - 送信可能な宛先として扱うならRFC5321を基準にする
 - 既存のメールヘッダを読む側はRFC5322の緩い構文も読める必要がある
-- つまり「生成はRFC5321、解釈はRFC5322」
+- 生成はRFC5321、解釈はRFC5322
 
 ---
 <!-- _class: divider -->
@@ -262,20 +271,20 @@ WHATWG: Apple, Mozilla, Operaのメンバーで創立されたワーキンググ
 
 > A valid email address is a string that matches the email production of the following ABNF, the character set for which is Unicode. This ABNF implements the extensions described in RFC 1123.
 
-![w:100%](images/html_standard.png)
+![](images/html_standard.png)
 
 ---
 
 # willful violation
 
-![w:100%](images/html_standard_note.png)
+![](images/html_standard_note.png)
 
 > この要件は、 RFC 5322 に対する意図的な違反です。RFC 5322 では、電子メール アドレスの構文が定義されていますが、これは同時に厳格すぎ（「@」文字の前）、曖昧すぎ（「@」文字の後）、緩すぎ（コメント、空白文字、引用符付き文字列をほとんどのユーザーには馴染みのない方法で許可している）であるため、ここでは実用的ではありません。
 
 ---
 <!-- _class: image-only -->
 
-![w:100%](images/html_standard_regex.png)
+![](images/html_standard_regex.png)
 
 ---
 <!-- _class: divider -->
@@ -293,9 +302,9 @@ WHATWG: Apple, Mozilla, Operaのメンバーで創立されたワーキンググ
 # おわり
 
 ---
+<!-- _class: appendix -->
 
 # Appendix
-<!-- _class: appendix -->
 
 - RFC5321
   - https://www.rfc-editor.org/rfc/rfc5321
